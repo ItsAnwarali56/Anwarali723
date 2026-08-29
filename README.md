@@ -8,14 +8,14 @@ I work across Artificial Intelligence, Machine Learning, Computer Vision, NLP, G
 
 ## 🚀 About Me
 
-- 🎓 Bachelor's in Artificial Intelligence
-- 🤖 Focused on AI, Machine Learning, Computer Vision & NLP
-- 🐍 Python Developer
-- ⚡ Backend & API Development
-- 🌐 Web Development
-- 🧠 Generative AI & AI Agents
-- 📊 Data & Machine Learning
-- 💻 Software Development & Problem Solving
+* 🎓 Bachelor's in Artificial Intelligence
+* 🤖 Focused on AI, Machine Learning, Computer Vision & NLP
+* 🐍 Python Developer
+* ⚡ Backend & API Development
+* 🌐 Web Development
+* 🧠 Generative AI & AI Agents
+* 📊 Data & Machine Learning
+* 💻 Software Development & Problem Solving
 
 ## 🛠️ Tech Stack
 
@@ -41,11 +41,11 @@ Git • GitHub • VS Code • Google Colab • Streamlit
 
 An intelligent classroom monitoring system using computer vision for:
 
-- Face Recognition
-- Automated Attendance
-- Attention Detection
-- Hand Raise Detection
-- Real-time Monitoring
+* Face Recognition
+* Automated Attendance
+* Attention Detection
+* Hand Raise Detection
+* Real-time Monitoring
 
 **Technologies:** Python • OpenCV • FaceNet • MediaPipe • YOLOv8 • FastAPI
 
@@ -63,15 +63,15 @@ An interactive chatbot designed to help users discover and interact with recipe 
 
 ## 📚 Currently Learning
 
-- Machine Learning
-- Deep Learning
-- Natural Language Processing
-- Computer Vision
-- Generative AI
-- AI Agents
-- Large Language Models
-- Backend Development
-- Full-Stack Web Development
+* Machine Learning
+* Deep Learning
+* Natural Language Processing
+* Computer Vision
+* Generative AI
+* AI Agents
+* Large Language Models
+* Backend Development
+* Full-Stack Web Development
 
 ## 🎯 Career Focus
 
@@ -79,9 +79,5 @@ I am working toward becoming a strong AI Engineer capable of designing complete 
 
 ## 🤝 Let's Connect
 
-- 💼 LinkedIn: [Anwar Ali](https://www.linkedin.com/in/anwar-ali56)
-- 💻 GitHub: [@ItsAnwarali56](https://github.com/ItsAnwarali56)
-
----
-
-### 💡 Build. Learn. Solve. Repeat.
+* 💼 LinkedIn: [Anwar Ali](https://www.linkedin.com/in/anwar-ali56)
+* 💻 GitHub: [@ItsAnwarali56](https://github.com/ItsAnwarali56)
